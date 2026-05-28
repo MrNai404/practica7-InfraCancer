@@ -1,0 +1,3502 @@
+[2026-05-28 22:25:18Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.credentials'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO HostContext] Well known config file 'Runner': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.runner'
+[2026-05-28 22:25:18Z INFO Worker] Version: 2.334.0
+[2026-05-28 22:25:18Z INFO Worker] Commit: f1995ede5d885c997d13d8eca5467c4ce97fe69c
+[2026-05-28 22:25:18Z INFO Worker] Culture: es-VE
+[2026-05-28 22:25:18Z INFO Worker] UI Culture: es-MX
+[2026-05-28 22:25:18Z INFO Worker] Waiting to receive the job message from the channel.
+[2026-05-28 22:25:18Z INFO ProcessChannel] Receiving message of length 24655, with hash 'e1795f0b5ff23b3d69495d2f77820ecd3ce66665d040fa0f54651a0b63fead5d'
+[2026-05-28 22:25:18Z INFO Worker] Message received.
+[2026-05-28 22:25:18Z INFO Worker] Job message:
+ {
+  "environmentVariables": [
+    {
+      "type": 2,
+      "file": 1,
+      "line": 12,
+      "col": 3,
+      "map": [
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 12,
+            "col": 3,
+            "lit": "IMAGE_NAME"
+          },
+          "value": {
+            "type": 3,
+            "file": 1,
+            "line": 12,
+            "col": 15,
+            "expr": "format('{0}/{1}', secrets.DOCKERHUB_USERNAME, github.event.repository.name)"
+          }
+        }
+      ]
+    }
+  ],
+  "fileTable": [
+    ".github/workflows/docker-publish.yml"
+  ],
+  "mask": [
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    }
+  ],
+  "steps": [
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/checkout",
+        "ref": "v4",
+        "repositoryType": "GitHub"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 75,
+        "col": 15,
+        "lit": "Code checkout (Manifiesto K8s)"
+      },
+      "contextName": "__actions_checkout",
+      "condition": "success()",
+      "id": "78ba8581-af02-4074-a017-d58811279727",
+      "name": "__actions_checkout"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 78,
+        "col": 15,
+        "lit": "Set up kubectl"
+      },
+      "contextName": "__run",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 79,
+              "col": 14,
+              "lit": "# Install kubectl if not already available\nif ! command -v kubectl &> /dev/null; then\n  curl -LO \"https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl\"\n  chmod +x kubectl\n  sudo mv kubectl /usr/local/bin/\nfi\n"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "9ec1d174-46ef-4382-bcfb-7aa67b2533cd",
+      "name": "__run"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 87,
+        "col": 15,
+        "lit": "Update deployment image"
+      },
+      "contextName": "__run_2",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 3,
+              "file": 1,
+              "line": 88,
+              "col": 14,
+              "expr": "format('# Update the deployment with the new image using abbreviated SHA\nkubectl set image deployment/{0} \\\n  {1}={2}/{3}:sha-${{GITHUB_SHA::7}} \\\n  --namespace={4}\n', vars.DEPLOYMENT_NAME, vars.DEPLOYMENT_NAME, vars.REGISTRY, env.IMAGE_NAME, vars.NAMESPACE)"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "f81a12e6-0b6e-443a-b2f7-1b4de7b27a6f",
+      "name": "__run_2"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 94,
+        "col": 15,
+        "lit": "Wait for deployment rollout"
+      },
+      "contextName": "__run_3",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 3,
+              "file": 1,
+              "line": 95,
+              "col": 14,
+              "expr": "format('# Wait for the deployment to complete\nkubectl rollout status deployment/{0} \\\n  --namespace={1} \\\n  --timeout=30s\n', vars.DEPLOYMENT_NAME, vars.NAMESPACE)"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "186bfdd4-ff0b-4998-baf3-73bdf2871e5b",
+      "name": "__run_3"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 101,
+        "col": 15,
+        "lit": "Verify deployment"
+      },
+      "contextName": "__run_4",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 3,
+              "file": 1,
+              "line": 102,
+              "col": 14,
+              "expr": "format('# Get deployment status\nkubectl get deployment {0} --namespace={1}\n\n# Get pod status\nkubectl get pods -l name=pod-{2} --namespace={3}\n\n# Show recent events\nkubectl get events --namespace={4} --sort-by=''.lastTimestamp'' | tail -10', vars.DEPLOYMENT_NAME, vars.NAMESPACE, vars.DEPLOYMENT_NAME, vars.NAMESPACE, vars.NAMESPACE)"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "90954f6c-03f4-4461-a749-348eac47199f",
+      "name": "__run_4"
+    }
+  ],
+  "variables": {
+    "Actions.EnableHttpRedirects": {
+      "value": "true"
+    },
+    "DOCKERHUB_USERNAME": {
+      "value": "***",
+      "isSecret": true
+    },
+    "DistributedTask.AddWarningToNode12Action": {
+      "value": "true"
+    },
+    "DistributedTask.AddWarningToNode16Action": {
+      "value": "true"
+    },
+    "DistributedTask.AllowRunnerContainerHooks": {
+      "value": "true"
+    },
+    "DistributedTask.DeprecateStepOutputCommands": {
+      "value": "true"
+    },
+    "DistributedTask.DetailUntarFailure": {
+      "value": "true"
+    },
+    "DistributedTask.EnableCompositeActions": {
+      "value": "true"
+    },
+    "DistributedTask.EnableJobServerQueueTelemetry": {
+      "value": "true"
+    },
+    "DistributedTask.EnhancedAnnotations": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode16": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode20": {
+      "value": "true"
+    },
+    "DistributedTask.LogTemplateErrorsAsDebugMessages": {
+      "value": "true"
+    },
+    "DistributedTask.MarkJobAsFailedOnWorkerCrash": {
+      "value": "true"
+    },
+    "DistributedTask.NewActionMetadata": {
+      "value": "true"
+    },
+    "DistributedTask.UploadStepSummary": {
+      "value": "true"
+    },
+    "DistributedTask.UseActionArchiveCache": {
+      "value": "true"
+    },
+    "DistributedTask.UseWhich2": {
+      "value": "true"
+    },
+    "RunService.FixEmbeddedIssues": {
+      "value": "true"
+    },
+    "actions.runner.requirenode24": {
+      "value": "false"
+    },
+    "actions.runner.usenode24bydefault": {
+      "value": "false"
+    },
+    "actions.runner.warnonnode20": {
+      "value": "true"
+    },
+    "actions_add_check_run_id_to_job_context": {
+      "value": "true"
+    },
+    "actions_batch_action_resolution": {
+      "value": "false"
+    },
+    "actions_container_action_runner_temp": {
+      "value": "true"
+    },
+    "actions_display_helpful_actions_download_errors": {
+      "value": "true"
+    },
+    "actions_runner_compare_workflow_parser": {
+      "value": "false"
+    },
+    "actions_runner_deprecate_linux_arm32": {
+      "value": "false"
+    },
+    "actions_runner_emit_composite_markers": {
+      "value": "false"
+    },
+    "actions_runner_kill_linux_arm32": {
+      "value": "false"
+    },
+    "actions_runner_node20_removal_date": {
+      "value": ""
+    },
+    "actions_runner_node24_default_date": {
+      "value": ""
+    },
+    "actions_service_container_command": {
+      "value": "true"
+    },
+    "actions_set_orchestration_id_env_for_actions": {
+      "value": "true"
+    },
+    "actions_skip_retry_complete_job_upon_known_errors": {
+      "value": "true"
+    },
+    "actions_snapshot_preflight_hosted_runner_check": {
+      "value": "false"
+    },
+    "actions_snapshot_preflight_image_gen_pool_check": {
+      "value": "false"
+    },
+    "actions_use_bearer_token_for_codeload": {
+      "value": "false"
+    },
+    "actions_uses_cache_service_v2": {
+      "value": "true"
+    },
+    "github_token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.from_run_service": {
+      "value": "true"
+    },
+    "system.github.job": {
+      "value": "deploy-to-k8s"
+    },
+    "system.github.launch_endpoint": {
+      "value": "https://launch.actions.githubusercontent.com"
+    },
+    "system.github.results_endpoint": {
+      "value": "https://results-receiver.actions.githubusercontent.com/"
+    },
+    "system.github.results_upload_with_sdk": {
+      "value": "true"
+    },
+    "system.github.token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.github.token.permissions": {
+      "value": "{\"Contents\":\"read\",\"Metadata\":\"read\",\"Packages\":\"read\"}"
+    },
+    "system.orchestrationId": {
+      "value": "7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c.deploy-to-k8s.__default"
+    },
+    "system.phaseDisplayName": {
+      "value": "deploy-to-k8s"
+    },
+    "system.runner.lowdiskspacethreshold": {
+      "value": "100"
+    },
+    "system.runnerEnvironment": {
+      "value": "self-hosted"
+    },
+    "system.runnerGroupName": {
+      "value": "Default"
+    }
+  },
+  "messageType": "RunnerJobRequest",
+  "plan": {
+    "scopeIdentifier": "00000000-0000-0000-0000-000000000000",
+    "planType": "actions",
+    "version": 0,
+    "planId": "7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c",
+    "planGroup": null,
+    "artifactUri": null,
+    "artifactLocation": null,
+    "definition": null,
+    "owner": null
+  },
+  "timeline": {
+    "id": "7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c",
+    "changeId": 0,
+    "location": null
+  },
+  "jobId": "b85fb8fe-6126-5937-ad7c-83fd9287dd1d",
+  "jobDisplayName": "deploy-to-k8s",
+  "jobName": "__default",
+  "requestId": 0,
+  "lockedUntil": "0001-01-01T00:00:00",
+  "resources": {
+    "endpoints": [
+      {
+        "data": {
+          "ServerId": "",
+          "ServerName": "",
+          "CacheServerUrl": "https://artifactcache.actions.githubusercontent.com/5Fx4bzgdtoAlgijBxB6qVu4V8jjFJP7ZDemSVluS48nKeB6XLm/",
+          "FeedStreamUrl": "wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock",
+          "ResultsServiceUrl": "https://results-receiver.actions.githubusercontent.com/",
+          "PipelinesServiceUrl": "https://pipelinesghubeus8.actions.githubusercontent.com/5Fx4bzgdtoAlgijBxB6qVu4V8jjFJP7ZDemSVluS48nKeB6XLm/",
+          "GenerateIdTokenUrl": "",
+          "ConnectivityChecks": "[\"https://broker.actions.githubusercontent.com/health\",\"https://token.actions.githubusercontent.com/ready\",\"https://run.actions.githubusercontent.com/health\"]"
+        },
+        "name": "SystemVssConnection",
+        "url": "https://run-actions-2-azure-eastus.actions.githubusercontent.com/214/",
+        "authorization": {
+          "parameters": {
+            "AccessToken": "***"
+          },
+          "scheme": "OAuth"
+        },
+        "isShared": false,
+        "isReady": true
+      }
+    ]
+  },
+  "contextData": {
+    "github": {
+      "t": 2,
+      "d": [
+        {
+          "k": "ref",
+          "v": "refs/heads/main"
+        },
+        {
+          "k": "sha",
+          "v": "be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+        },
+        {
+          "k": "repository",
+          "v": "MrNai404/practica7-InfraCancer"
+        },
+        {
+          "k": "repository_owner",
+          "v": "MrNai404"
+        },
+        {
+          "k": "repository_owner_id",
+          "v": "162437886"
+        },
+        {
+          "k": "repositoryUrl",
+          "v": "git://github.com/MrNai404/practica7-InfraCancer.git"
+        },
+        {
+          "k": "run_id",
+          "v": "26605770253"
+        },
+        {
+          "k": "run_number",
+          "v": "5"
+        },
+        {
+          "k": "retention_days",
+          "v": "90"
+        },
+        {
+          "k": "run_attempt",
+          "v": "1"
+        },
+        {
+          "k": "artifact_cache_size_limit",
+          "v": "10"
+        },
+        {
+          "k": "repository_visibility",
+          "v": "public"
+        },
+        {
+          "k": "actor_id",
+          "v": "162437886"
+        },
+        {
+          "k": "actor",
+          "v": "MrNai404"
+        },
+        {
+          "k": "workflow",
+          "v": "Docker Build & Push on Github"
+        },
+        {
+          "k": "head_ref",
+          "v": ""
+        },
+        {
+          "k": "base_ref",
+          "v": ""
+        },
+        {
+          "k": "event_name",
+          "v": "push"
+        },
+        {
+          "k": "server_url",
+          "v": "https://github.com"
+        },
+        {
+          "k": "api_url",
+          "v": "https://api.github.com"
+        },
+        {
+          "k": "graphql_url",
+          "v": "https://api.github.com/graphql"
+        },
+        {
+          "k": "ref_name",
+          "v": "main"
+        },
+        {
+          "k": "ref_protected",
+          "v": false
+        },
+        {
+          "k": "ref_type",
+          "v": "branch"
+        },
+        {
+          "k": "secret_source",
+          "v": "Actions"
+        },
+        {
+          "k": "event",
+          "v": {
+            "t": 2,
+            "d": [
+              {
+                "k": "after",
+                "v": "be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+              },
+              {
+                "k": "base_ref",
+                "v": null
+              },
+              {
+                "k": "before",
+                "v": "deecb3da883f69be6991b2929615a0efe1257714"
+              },
+              {
+                "k": "commits",
+                "v": {
+                  "t": 1,
+                  "a": [
+                    {
+                      "t": 2,
+                      "d": [
+                        {
+                          "k": "author",
+                          "v": {
+                            "t": 2,
+                            "d": [
+                              {
+                                "k": "email",
+                                "v": "nicolaipirela@gmail.com"
+                              },
+                              {
+                                "k": "name",
+                                "v": "NAI"
+                              },
+                              {
+                                "k": "username",
+                                "v": "MrNai404"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "k": "committer",
+                          "v": {
+                            "t": 2,
+                            "d": [
+                              {
+                                "k": "email",
+                                "v": "nicolaipirela@gmail.com"
+                              },
+                              {
+                                "k": "name",
+                                "v": "NAI"
+                              },
+                              {
+                                "k": "username",
+                                "v": "MrNai404"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "k": "distinct",
+                          "v": true
+                        },
+                        {
+                          "k": "id",
+                          "v": "be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+                        },
+                        {
+                          "k": "message",
+                          "v": "Funciona o te mato"
+                        },
+                        {
+                          "k": "timestamp",
+                          "v": "2026-05-29T00:23:00+02:00"
+                        },
+                        {
+                          "k": "tree_id",
+                          "v": "6a3fe1a80072dba85a516adffa682805e5726301"
+                        },
+                        {
+                          "k": "url",
+                          "v": "https://github.com/MrNai404/practica7-InfraCancer/commit/be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "compare",
+                "v": "https://github.com/MrNai404/practica7-InfraCancer/compare/deecb3da883f...be78148ddaa6"
+              },
+              {
+                "k": "created",
+                "v": false
+              },
+              {
+                "k": "deleted",
+                "v": false
+              },
+              {
+                "k": "forced",
+                "v": false
+              },
+              {
+                "k": "head_commit",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "author",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "email",
+                            "v": "nicolaipirela@gmail.com"
+                          },
+                          {
+                            "k": "name",
+                            "v": "NAI"
+                          },
+                          {
+                            "k": "username",
+                            "v": "MrNai404"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "committer",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "email",
+                            "v": "nicolaipirela@gmail.com"
+                          },
+                          {
+                            "k": "name",
+                            "v": "NAI"
+                          },
+                          {
+                            "k": "username",
+                            "v": "MrNai404"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "distinct",
+                      "v": true
+                    },
+                    {
+                      "k": "id",
+                      "v": "be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+                    },
+                    {
+                      "k": "message",
+                      "v": "Funciona o te mato"
+                    },
+                    {
+                      "k": "timestamp",
+                      "v": "2026-05-29T00:23:00+02:00"
+                    },
+                    {
+                      "k": "tree_id",
+                      "v": "6a3fe1a80072dba85a516adffa682805e5726301"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://github.com/MrNai404/practica7-InfraCancer/commit/be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "pusher",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "email",
+                      "v": "162437886+MrNai404@users.noreply.github.com"
+                    },
+                    {
+                      "k": "name",
+                      "v": "MrNai404"
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "ref",
+                "v": "refs/heads/main"
+              },
+              {
+                "k": "repository",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "allow_forking",
+                      "v": true
+                    },
+                    {
+                      "k": "archive_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/{archive_format}{/ref}"
+                    },
+                    {
+                      "k": "archived",
+                      "v": false
+                    },
+                    {
+                      "k": "assignees_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/assignees{/user}"
+                    },
+                    {
+                      "k": "blobs_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/git/blobs{/sha}"
+                    },
+                    {
+                      "k": "branches_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/branches{/branch}"
+                    },
+                    {
+                      "k": "clone_url",
+                      "v": "https://github.com/MrNai404/practica7-InfraCancer.git"
+                    },
+                    {
+                      "k": "collaborators_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/collaborators{/collaborator}"
+                    },
+                    {
+                      "k": "comments_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/comments{/number}"
+                    },
+                    {
+                      "k": "commits_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/commits{/sha}"
+                    },
+                    {
+                      "k": "compare_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/compare/{base}...{head}"
+                    },
+                    {
+                      "k": "contents_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/contents/{+path}"
+                    },
+                    {
+                      "k": "contributors_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/contributors"
+                    },
+                    {
+                      "k": "created_at",
+                      "v": 1779992929.0
+                    },
+                    {
+                      "k": "default_branch",
+                      "v": "main"
+                    },
+                    {
+                      "k": "deployments_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/deployments"
+                    },
+                    {
+                      "k": "description",
+                      "v": null
+                    },
+                    {
+                      "k": "disabled",
+                      "v": false
+                    },
+                    {
+                      "k": "downloads_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/downloads"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/events"
+                    },
+                    {
+                      "k": "fork",
+                      "v": false
+                    },
+                    {
+                      "k": "forks",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "forks_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "forks_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/forks"
+                    },
+                    {
+                      "k": "full_name",
+                      "v": "MrNai404/practica7-InfraCancer"
+                    },
+                    {
+                      "k": "git_commits_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/git/commits{/sha}"
+                    },
+                    {
+                      "k": "git_refs_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/git/refs{/sha}"
+                    },
+                    {
+                      "k": "git_tags_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/git/tags{/sha}"
+                    },
+                    {
+                      "k": "git_url",
+                      "v": "git://github.com/MrNai404/practica7-InfraCancer.git"
+                    },
+                    {
+                      "k": "has_discussions",
+                      "v": false
+                    },
+                    {
+                      "k": "has_downloads",
+                      "v": true
+                    },
+                    {
+                      "k": "has_issues",
+                      "v": true
+                    },
+                    {
+                      "k": "has_pages",
+                      "v": false
+                    },
+                    {
+                      "k": "has_projects",
+                      "v": true
+                    },
+                    {
+                      "k": "has_pull_requests",
+                      "v": true
+                    },
+                    {
+                      "k": "has_wiki",
+                      "v": true
+                    },
+                    {
+                      "k": "homepage",
+                      "v": null
+                    },
+                    {
+                      "k": "hooks_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/hooks"
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://github.com/MrNai404/practica7-InfraCancer"
+                    },
+                    {
+                      "k": "id",
+                      "v": 1252651538.0
+                    },
+                    {
+                      "k": "is_template",
+                      "v": false
+                    },
+                    {
+                      "k": "issue_comment_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/issues/comments{/number}"
+                    },
+                    {
+                      "k": "issue_events_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/issues/events{/number}"
+                    },
+                    {
+                      "k": "issues_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/issues{/number}"
+                    },
+                    {
+                      "k": "keys_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/keys{/key_id}"
+                    },
+                    {
+                      "k": "labels_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/labels{/name}"
+                    },
+                    {
+                      "k": "language",
+                      "v": "JavaScript"
+                    },
+                    {
+                      "k": "languages_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/languages"
+                    },
+                    {
+                      "k": "license",
+                      "v": null
+                    },
+                    {
+                      "k": "master_branch",
+                      "v": "main"
+                    },
+                    {
+                      "k": "merges_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/merges"
+                    },
+                    {
+                      "k": "milestones_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/milestones{/number}"
+                    },
+                    {
+                      "k": "mirror_url",
+                      "v": null
+                    },
+                    {
+                      "k": "name",
+                      "v": "practica7-InfraCancer"
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "R_kgDOSqnyEg"
+                    },
+                    {
+                      "k": "notifications_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/notifications{?since,all,participating}"
+                    },
+                    {
+                      "k": "open_issues",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "open_issues_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "owner",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "avatar_url",
+                            "v": "https://avatars.githubusercontent.com/u/162437886?v=4"
+                          },
+                          {
+                            "k": "email",
+                            "v": "162437886+MrNai404@users.noreply.github.com"
+                          },
+                          {
+                            "k": "events_url",
+                            "v": "https://api.github.com/users/MrNai404/events{/privacy}"
+                          },
+                          {
+                            "k": "followers_url",
+                            "v": "https://api.github.com/users/MrNai404/followers"
+                          },
+                          {
+                            "k": "following_url",
+                            "v": "https://api.github.com/users/MrNai404/following{/other_user}"
+                          },
+                          {
+                            "k": "gists_url",
+                            "v": "https://api.github.com/users/MrNai404/gists{/gist_id}"
+                          },
+                          {
+                            "k": "gravatar_id",
+                            "v": ""
+                          },
+                          {
+                            "k": "html_url",
+                            "v": "https://github.com/MrNai404"
+                          },
+                          {
+                            "k": "id",
+                            "v": 162437886.0
+                          },
+                          {
+                            "k": "login",
+                            "v": "MrNai404"
+                          },
+                          {
+                            "k": "name",
+                            "v": "MrNai404"
+                          },
+                          {
+                            "k": "node_id",
+                            "v": "U_kgDOCa6a_g"
+                          },
+                          {
+                            "k": "organizations_url",
+                            "v": "https://api.github.com/users/MrNai404/orgs"
+                          },
+                          {
+                            "k": "received_events_url",
+                            "v": "https://api.github.com/users/MrNai404/received_events"
+                          },
+                          {
+                            "k": "repos_url",
+                            "v": "https://api.github.com/users/MrNai404/repos"
+                          },
+                          {
+                            "k": "site_admin",
+                            "v": false
+                          },
+                          {
+                            "k": "starred_url",
+                            "v": "https://api.github.com/users/MrNai404/starred{/owner}{/repo}"
+                          },
+                          {
+                            "k": "subscriptions_url",
+                            "v": "https://api.github.com/users/MrNai404/subscriptions"
+                          },
+                          {
+                            "k": "type",
+                            "v": "User"
+                          },
+                          {
+                            "k": "url",
+                            "v": "https://api.github.com/users/MrNai404"
+                          },
+                          {
+                            "k": "user_view_type",
+                            "v": "public"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "private",
+                      "v": false
+                    },
+                    {
+                      "k": "pull_request_creation_policy",
+                      "v": "all"
+                    },
+                    {
+                      "k": "pulls_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/pulls{/number}"
+                    },
+                    {
+                      "k": "pushed_at",
+                      "v": 1780006987.0
+                    },
+                    {
+                      "k": "releases_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/releases{/id}"
+                    },
+                    {
+                      "k": "size",
+                      "v": 178510.0
+                    },
+                    {
+                      "k": "ssh_url",
+                      "v": "git@github.com:MrNai404/practica7-InfraCancer.git"
+                    },
+                    {
+                      "k": "stargazers",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "stargazers_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "stargazers_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/stargazers"
+                    },
+                    {
+                      "k": "statuses_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/statuses/{sha}"
+                    },
+                    {
+                      "k": "subscribers_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/subscribers"
+                    },
+                    {
+                      "k": "subscription_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/subscription"
+                    },
+                    {
+                      "k": "svn_url",
+                      "v": "https://github.com/MrNai404/practica7-InfraCancer"
+                    },
+                    {
+                      "k": "tags_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/tags"
+                    },
+                    {
+                      "k": "teams_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/teams"
+                    },
+                    {
+                      "k": "topics",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "trees_url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer/git/trees{/sha}"
+                    },
+                    {
+                      "k": "updated_at",
+                      "v": "2026-05-28T22:18:51Z"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://api.github.com/repos/MrNai404/practica7-InfraCancer"
+                    },
+                    {
+                      "k": "visibility",
+                      "v": "public"
+                    },
+                    {
+                      "k": "watchers",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "watchers_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "web_commit_signoff_required",
+                      "v": false
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "sender",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "avatar_url",
+                      "v": "https://avatars.githubusercontent.com/u/162437886?v=4"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://api.github.com/users/MrNai404/events{/privacy}"
+                    },
+                    {
+                      "k": "followers_url",
+                      "v": "https://api.github.com/users/MrNai404/followers"
+                    },
+                    {
+                      "k": "following_url",
+                      "v": "https://api.github.com/users/MrNai404/following{/other_user}"
+                    },
+                    {
+                      "k": "gists_url",
+                      "v": "https://api.github.com/users/MrNai404/gists{/gist_id}"
+                    },
+                    {
+                      "k": "gravatar_id",
+                      "v": ""
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://github.com/MrNai404"
+                    },
+                    {
+                      "k": "id",
+                      "v": 162437886.0
+                    },
+                    {
+                      "k": "login",
+                      "v": "MrNai404"
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "U_kgDOCa6a_g"
+                    },
+                    {
+                      "k": "organizations_url",
+                      "v": "https://api.github.com/users/MrNai404/orgs"
+                    },
+                    {
+                      "k": "received_events_url",
+                      "v": "https://api.github.com/users/MrNai404/received_events"
+                    },
+                    {
+                      "k": "repos_url",
+                      "v": "https://api.github.com/users/MrNai404/repos"
+                    },
+                    {
+                      "k": "site_admin",
+                      "v": false
+                    },
+                    {
+                      "k": "starred_url",
+                      "v": "https://api.github.com/users/MrNai404/starred{/owner}{/repo}"
+                    },
+                    {
+                      "k": "subscriptions_url",
+                      "v": "https://api.github.com/users/MrNai404/subscriptions"
+                    },
+                    {
+                      "k": "type",
+                      "v": "User"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://api.github.com/users/MrNai404"
+                    },
+                    {
+                      "k": "user_view_type",
+                      "v": "public"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "k": "workflow_ref",
+          "v": "MrNai404/practica7-InfraCancer/.github/workflows/docker-publish.yml@refs/heads/main"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+        },
+        {
+          "k": "repository_id",
+          "v": "1252651538"
+        },
+        {
+          "k": "triggering_actor",
+          "v": "MrNai404"
+        }
+      ]
+    },
+    "inputs": {
+      "t": 2
+    },
+    "job": {
+      "t": 2,
+      "d": [
+        {
+          "k": "check_run_id",
+          "v": 78400592499.0
+        },
+        {
+          "k": "workflow_ref",
+          "v": "MrNai404/practica7-InfraCancer/.github/workflows/docker-publish.yml@refs/heads/main"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "be78148ddaa6801908f76ac359dec9b8cd3e82c1"
+        },
+        {
+          "k": "workflow_repository",
+          "v": "MrNai404/practica7-InfraCancer"
+        },
+        {
+          "k": "workflow_file_path",
+          "v": ".github/workflows/docker-publish.yml"
+        }
+      ]
+    },
+    "matrix": null,
+    "needs": {
+      "t": 2,
+      "d": [
+        {
+          "k": "build-and-publish",
+          "v": {
+            "t": 2,
+            "d": [
+              {
+                "k": "result",
+                "v": "success"
+              },
+              {
+                "k": "outputs",
+                "v": {
+                  "t": 2
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "strategy": {
+      "t": 2,
+      "d": [
+        {
+          "k": "fail-fast",
+          "v": true
+        },
+        {
+          "k": "job-index",
+          "v": 0.0
+        },
+        {
+          "k": "job-total",
+          "v": 1.0
+        },
+        {
+          "k": "max-parallel",
+          "v": 1.0
+        }
+      ]
+    },
+    "vars": {
+      "t": 2,
+      "d": [
+        {
+          "k": "DEPLOYMENT_NAME",
+          "v": "springuma"
+        },
+        {
+          "k": "NAMESPACE",
+          "v": "default"
+        },
+        {
+          "k": "REGISTRY",
+          "v": "docker.io"
+        }
+      ]
+    }
+  },
+  "billingOwnerId": "U_kgDOCa6a_g"
+}
+[2026-05-28 22:25:18Z INFO JobRunner] Job ID b85fb8fe-6126-5937-ad7c-83fd9287dd1d
+[2026-05-28 22:25:18Z INFO ConfigurationStore] currentAssemblyLocation: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin\Runner.Worker.dll
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO ConfigurationStore] binPath: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO ConfigurationStore] RootFolder: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO HostContext] Well known config file 'Runner': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.runner'
+[2026-05-28 22:25:18Z INFO ConfigurationStore] ConfigFilePath: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.runner
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO HostContext] Well known config file 'MigratedRunner': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.runner_migrated'
+[2026-05-28 22:25:18Z INFO ConfigurationStore] MigratedConfigFilePath: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.runner_migrated
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.credentials'
+[2026-05-28 22:25:18Z INFO ConfigurationStore] CredFilePath: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.credentials
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO HostContext] Well known config file 'MigratedCredentials': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.credentials_migrated'
+[2026-05-28 22:25:18Z INFO ConfigurationStore] MigratedCredFilePath: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.credentials_migrated
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:18Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:18Z INFO HostContext] Well known config file 'Service': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.service'
+[2026-05-28 22:25:18Z INFO ConfigurationStore] ServiceConfigFilePath: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.service
+[2026-05-28 22:25:18Z INFO ConfigurationStore] Read setting file: 404 chars
+[2026-05-28 22:25:19Z INFO JobRunner] Initializing launch client
+[2026-05-28 22:25:19Z INFO JobServerQueue] Initializing results client
+[2026-05-28 22:25:19Z INFO ResultServer] Creating websocket client ...wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock
+[2026-05-28 22:25:19Z INFO ResultServer] Attempting to start websocket client with delay 00:00:00.
+[2026-05-28 22:25:19Z INFO JobServerQueue] Start process web console line queue.
+[2026-05-28 22:25:19Z INFO JobServerQueue] Start process file upload queue.
+[2026-05-28 22:25:19Z INFO JobServerQueue] Start results file upload queue.
+[2026-05-28 22:25:19Z INFO JobServerQueue] Starting results-based upload queue...
+[2026-05-28 22:25:19Z INFO JobServerQueue] Start process timeline update queue.
+[2026-05-28 22:25:19Z INFO ExecutionContext] Initializing Job context
+[2026-05-28 22:25:19Z INFO ExecutionContext] Initialize GitHub context
+[2026-05-28 22:25:19Z INFO ExecutionContext] Initialize Env context
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:19Z INFO JobRunner] Starting the job execution context.
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO JobRunner] Validating directory permissions for: 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Tools': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_tool'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Temp': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp'
+[2026-05-28 22:25:19Z INFO JobRunner] Getting job extension.
+[2026-05-28 22:25:19Z INFO JobRunner] Initialize job. Getting all job steps.
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.credentials'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known config file 'SetupInfo': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\.setup_info'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO PipelineDirectoryManager] Loading tracking config if exists: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_PipelineMapping\MrNai404/practica7-InfraCancer\PipelineFolder.json
+[2026-05-28 22:25:19Z INFO PipelineDirectoryManager] Updating job run properties.
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO JobExtension] Downloading actions
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:19Z INFO Worker] Listening for cancel message from the channel.
+[2026-05-28 22:25:19Z INFO Worker] Waiting for the job to complete or for a cancel message from the channel.
+[2026-05-28 22:25:19Z INFO ResultServer] Successfully started websocket client.
+[2026-05-28 22:25:19Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'bf5e97a6-60bf-4c3f-9640-b574185f63d8', success rate: 1/1.
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:19Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:19Z INFO ActionManager] Save archive 'https://codeload.github.com/actions/checkout/zip/34e114876b0b11c390a56381ad16ebd13914f8d5' into C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions\_temp_9342d448-5d16-4e9c-a9c3-979632b3a834\f162c3e8-797e-42f9-80e7-5aaeb6551b61.zip.
+[2026-05-28 22:25:19Z INFO ActionManager] Using Basic token for action archive download.
+[2026-05-28 22:25:19Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'bf5e97a6-60bf-4c3f-9640-b574185f63d8', success rate: 1/1.
+[2026-05-28 22:25:20Z INFO JobServerQueue] Job timeline record has been updated for the first time.
+[2026-05-28 22:25:20Z INFO ActionManager] Request URL: https://codeload.github.com/actions/checkout/zip/34e114876b0b11c390a56381ad16ebd13914f8d5 X-GitHub-Request-Id: F8DF:1E8FAC:577D64:66ECD0:6A18C0D3 Http Status: OK
+[2026-05-28 22:25:20Z INFO ActionManager] Finished getting action repository.
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Load schema file with definitions: [
+  "null",
+  "boolean",
+  "number",
+  "string",
+  "sequence",
+  "mapping",
+  "any",
+  "action-root",
+  "inputs",
+  "input",
+  "outputs",
+  "output-definition",
+  "runs",
+  "container-runs",
+  "container-runs-args",
+  "container-runs-env",
+  "node-runs",
+  "plugin-runs",
+  "composite-runs",
+  "composite-steps",
+  "composite-step",
+  "run-step",
+  "uses-step",
+  "container-runs-context",
+  "output-value",
+  "input-default-context",
+  "non-empty-string",
+  "string-steps-context",
+  "boolean-steps-context",
+  "step-env",
+  "step-if",
+  "step-with"
+]
+[2026-05-28 22:25:20Z INFO ActionManifestManager] Load schema file with definitions: [
+  "null",
+  "boolean",
+  "number",
+  "string",
+  "sequence",
+  "mapping",
+  "any",
+  "action-root",
+  "inputs",
+  "input",
+  "outputs",
+  "output-definition",
+  "runs",
+  "container-runs",
+  "container-runs-args",
+  "container-runs-env",
+  "node-runs",
+  "plugin-runs",
+  "composite-runs",
+  "composite-steps",
+  "composite-step",
+  "run-step",
+  "uses-step",
+  "container-runs-context",
+  "output-value",
+  "input-default-context",
+  "non-empty-string",
+  "string-steps-context",
+  "boolean-steps-context",
+  "step-env",
+  "step-if",
+  "step-with"
+]
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-05-28 22:25:20Z INFO ActionManager] Action node.js file: dist/index.js, no more preparation.
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:20Z INFO ActionManager] Load action that reference repository from 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions\actions\checkout\v4'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-05-28 22:25:20Z INFO ActionManager] Action pre node.js file: N/A.
+[2026-05-28 22:25:20Z INFO ActionManager] Action node.js file: dist/index.js.
+[2026-05-28 22:25:20Z INFO ActionManager] Action post node.js file: dist/index.js.
+[2026-05-28 22:25:20Z INFO JobExtension] Adding .
+[2026-05-28 22:25:20Z INFO JobExtension] Adding .
+[2026-05-28 22:25:20Z INFO JobExtension] Adding .
+[2026-05-28 22:25:20Z INFO JobExtension] Adding .
+[2026-05-28 22:25:20Z INFO JobExtension] Adding .
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO JobExtension] Total accessible running process: 319.
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO JobExtension] Start checking server connectivity.
+[2026-05-28 22:25:20Z INFO JobExtension] Check server connectivity for https://broker.actions.githubusercontent.com/health.
+[2026-05-28 22:25:20Z INFO JobExtension] Check server connectivity for https://token.actions.githubusercontent.com/ready.
+[2026-05-28 22:25:20Z INFO JobExtension] Check server connectivity for https://run.actions.githubusercontent.com/health.
+[2026-05-28 22:25:20Z INFO JobExtension] Start checking service connectivity in background.
+[2026-05-28 22:25:20Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "setup_job",
+  "type": "runner",
+  "stage": "Pre",
+  "stepId": "bf5e97a6-60bf-4c3f-9640-b574185f63d8",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 2,
+  "startTime": "2026-05-28T22:25:19.0530345Z",
+  "finishTime": "2026-05-28T22:25:20.7750381Z"
+}.
+[2026-05-28 22:25:20Z INFO JobRunner] Total job steps: 5.
+[2026-05-28 22:25:20Z INFO JobRunner] Run all job steps.
+[2026-05-28 22:25:20Z INFO DapDebugger] DapDebugger initialized
+[2026-05-28 22:25:20Z INFO StepsRunner] Processing step: DisplayName='Code checkout (Manifiesto K8s)'
+[2026-05-28 22:25:20Z INFO StepsRunner] Evaluating: success()
+[2026-05-28 22:25:20Z INFO StepsRunner] Result: true
+[2026-05-28 22:25:20Z INFO StepsRunner] Starting the step.
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO StepsRunner] Which2: 'chcp'
+[2026-05-28 22:25:20Z INFO StepsRunner] Location: 'C:\Windows\system32\chcp.COM'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper] Starting process:
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   File name: 'C:\Windows\system32\chcp.COM'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper] Process started with process id 31520, waiting for process exit.
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper] Finished process 31520 with exit code 0, and elapsed time 00:00:00.0105969.
+[2026-05-28 22:25:20Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:20Z INFO ActionManager] Load action that reference repository from 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions\actions\checkout\v4'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-05-28 22:25:20Z INFO ActionManager] Action pre node.js file: N/A.
+[2026-05-28 22:25:20Z INFO ActionManager] Action node.js file: dist/index.js.
+[2026-05-28 22:25:20Z INFO ActionManager] Action post node.js file: dist/index.js.
+[2026-05-28 22:25:20Z INFO ExecutionContext] Reserve record order 7 to 12 for post job actions.
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Temp': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp'
+[2026-05-28 22:25:20Z INFO ExecutionContext] Write event payload to C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Temp': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp'
+[2026-05-28 22:25:20Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddPathFileCommand, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetEnvFileCommand, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.CreateStepSummaryCommand, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SaveStateFileCommand, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetOutputFileCommand, Runner.Worker
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'repository': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 6,
+  "col": 14,
+  "lit": "MrNai404/practica7-InfraCancer"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'ref': default value evaluate result: ""
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'token': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 24,
+  "col": 14,
+  "lit": "***"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'ssh-key': default value evaluate result: ""
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'ssh-known-hosts': default value evaluate result: ""
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'ssh-strict': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 47,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'ssh-user': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 51,
+  "col": 14,
+  "lit": "git"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'persist-credentials': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 54,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'path': default value evaluate result: ""
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'clean': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 59,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'filter': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 64,
+  "col": 14,
+  "lit": ""
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 69,
+  "col": 14,
+  "lit": ""
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout-cone-mode': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 73,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'fetch-depth': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 76,
+  "col": 14,
+  "lit": "1"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'fetch-tags': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 79,
+  "col": 14,
+  "lit": "false"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'show-progress': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 82,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'lfs': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 85,
+  "col": 14,
+  "lit": "false"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'submodules': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 94,
+  "col": 14,
+  "lit": "false"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'set-safe-directory': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 97,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:20Z INFO ActionManifestManagerLegacy] Input 'github-server-url': default value evaluate result: ""
+[2026-05-28 22:25:20Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.InternalPluginSetRepoPathCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetEnvCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetOutputCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SaveStateCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddPathCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddMaskCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddMatcherCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.RemoveMatcherCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.WarningCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.ErrorCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.NoticeCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.DebugCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.GroupCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.EndGroupCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.EchoCommandExtension, Runner.Worker
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command error
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command group
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-05-28 22:25:20Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:20Z INFO HostContext] Well known directory 'Externals': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\externals'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper] Starting process:
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\externals\node20\bin\node.exe'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Arguments: '"C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions\actions\checkout\v4\dist/index.js"'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\practica7-InfraCancer\practica7-InfraCancer'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Encoding web name: utf-8 ; code page: '65001'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-05-28 22:25:20Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'bf5e97a6-60bf-4c3f-9640-b574185f63d8', success rate: 1/1.
+[2026-05-28 22:25:20Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:20Z INFO ProcessInvokerWrapper] Process started with process id 26008, waiting for process exit.
+[2026-05-28 22:25:21Z INFO AddMaskCommandExtension] Add new secret mask with length of 588
+[2026-05-28 22:25:21Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-05-28 22:25:21Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag\blocks\7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c_bf5e97a6-60bf-4c3f-9640-b574185f63d8.1
+[2026-05-28 22:25:21Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-05-28 22:25:21Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:21Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:21Z INFO JobServerQueue] Tried to upload 1 file(s) to results, success rate: 1/1.
+[2026-05-28 22:25:21Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:22Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:22Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:23Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:24Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:30Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:30Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:30Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:39Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:39Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:40Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:40Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:40Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:40Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:40Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] Finished process 26008 with exit code 1, and elapsed time 00:00:20.4004953.
+[2026-05-28 22:25:41Z INFO JobServerQueue] Try to append 1 batches web console lines for record '78ba8581-af02-4074-a017-d58811279727', success rate: 1/1.
+[2026-05-28 22:25:41Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp\_runner_file_commands\step_summary_590e707d-b877-4fd1-ae1b-753572ac36dc) is empty; skipping attachment upload
+[2026-05-28 22:25:41Z INFO StepsRunner] Step result: Failed
+[2026-05-28 22:25:41Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "actions/checkout",
+  "ref": "v4",
+  "type": "node20",
+  "stage": "Main",
+  "stepId": "78ba8581-af02-4074-a017-d58811279727",
+  "stepContextName": "__actions_checkout",
+  "hasPreStep": false,
+  "hasPostStep": true,
+  "result": "failed",
+  "errorMessages": [
+    "unable to create file src/test/java/com/uma/example/springuma/integration/ImagenControllerWebTestClientIT.java: Filename too long",
+    "unable to create file src/test/java/com/uma/example/springuma/integration/InformeControllerWebTestClientIT.java: Filename too long",
+    "Could not reset index file to revision 'HEAD'."
+  ],
+  "executionTimeInSeconds": 21,
+  "startTime": "2026-05-28T22:25:20.7839136Z",
+  "finishTime": "2026-05-28T22:25:41.2473105Z"
+}.
+[2026-05-28 22:25:41Z INFO StepsRunner] Update job result with current step result 'Failed'.
+[2026-05-28 22:25:41Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-05-28 22:25:41Z INFO StepsRunner] Processing step: DisplayName='Set up kubectl'
+[2026-05-28 22:25:41Z INFO StepsRunner] Evaluating: success()
+[2026-05-28 22:25:41Z INFO StepsRunner] Result: false
+[2026-05-28 22:25:41Z INFO StepsRunner] Skipping step due to condition evaluation.
+[2026-05-28 22:25:41Z INFO StepsRunner] No need for updating job result with current step result 'Skipped'.
+[2026-05-28 22:25:41Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-05-28 22:25:41Z INFO StepsRunner] Processing step: DisplayName='Update deployment image'
+[2026-05-28 22:25:41Z INFO StepsRunner] Evaluating: success()
+[2026-05-28 22:25:41Z INFO StepsRunner] Result: false
+[2026-05-28 22:25:41Z INFO StepsRunner] Skipping step due to condition evaluation.
+[2026-05-28 22:25:41Z INFO StepsRunner] No need for updating job result with current step result 'Skipped'.
+[2026-05-28 22:25:41Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-05-28 22:25:41Z INFO StepsRunner] Processing step: DisplayName='Wait for deployment rollout'
+[2026-05-28 22:25:41Z INFO StepsRunner] Evaluating: success()
+[2026-05-28 22:25:41Z INFO StepsRunner] Result: false
+[2026-05-28 22:25:41Z INFO StepsRunner] Skipping step due to condition evaluation.
+[2026-05-28 22:25:41Z INFO StepsRunner] No need for updating job result with current step result 'Skipped'.
+[2026-05-28 22:25:41Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-05-28 22:25:41Z INFO StepsRunner] Processing step: DisplayName='Verify deployment'
+[2026-05-28 22:25:41Z INFO StepsRunner] Evaluating: success()
+[2026-05-28 22:25:41Z INFO StepsRunner] Result: false
+[2026-05-28 22:25:41Z INFO StepsRunner] Skipping step due to condition evaluation.
+[2026-05-28 22:25:41Z INFO StepsRunner] No need for updating job result with current step result 'Skipped'.
+[2026-05-28 22:25:41Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-05-28 22:25:41Z INFO StepsRunner] Processing step: DisplayName='Post Code checkout (Manifiesto K8s)'
+[2026-05-28 22:25:41Z INFO StepsRunner] Evaluating: always()
+[2026-05-28 22:25:41Z INFO StepsRunner] Result: true
+[2026-05-28 22:25:41Z INFO StepsRunner] Starting the step.
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:41Z INFO StepsRunner] Which2: 'chcp'
+[2026-05-28 22:25:41Z INFO StepsRunner] Location: 'C:\Windows\system32\chcp.COM'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] Starting process:
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   File name: 'C:\Windows\system32\chcp.COM'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] Process started with process id 35516, waiting for process exit.
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] Finished process 35516 with exit code 0, and elapsed time 00:00:00.0093774.
+[2026-05-28 22:25:41Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:41Z INFO ActionManager] Load action that reference repository from 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions\actions\checkout\v4'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Actions': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions'
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-05-28 22:25:41Z INFO ActionManager] Action pre node.js file: N/A.
+[2026-05-28 22:25:41Z INFO ActionManager] Action node.js file: dist/index.js.
+[2026-05-28 22:25:41Z INFO ActionManager] Action post node.js file: dist/index.js.
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Temp': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp'
+[2026-05-28 22:25:41Z INFO ExecutionContext] Write event payload to C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Work': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Temp': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp'
+[2026-05-28 22:25:41Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'repository': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 6,
+  "col": 14,
+  "lit": "MrNai404/practica7-InfraCancer"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'ref': default value evaluate result: ""
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'token': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 24,
+  "col": 14,
+  "lit": "***"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'ssh-key': default value evaluate result: ""
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'ssh-known-hosts': default value evaluate result: ""
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'ssh-strict': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 47,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'ssh-user': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 51,
+  "col": 14,
+  "lit": "git"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'persist-credentials': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 54,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'path': default value evaluate result: ""
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'clean': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 59,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'filter': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 64,
+  "col": 14,
+  "lit": ""
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 69,
+  "col": 14,
+  "lit": ""
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout-cone-mode': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 73,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'fetch-depth': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 76,
+  "col": 14,
+  "lit": "1"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'fetch-tags': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 79,
+  "col": 14,
+  "lit": "false"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'show-progress': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 82,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'lfs': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 85,
+  "col": 14,
+  "lit": "false"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'submodules': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 94,
+  "col": 14,
+  "lit": "false"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'set-safe-directory': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 97,
+  "col": 14,
+  "lit": "true"
+}
+[2026-05-28 22:25:41Z INFO ActionManifestManagerLegacy] Input 'github-server-url': default value evaluate result: ""
+[2026-05-28 22:25:41Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command error
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command group
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-05-28 22:25:41Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:41Z INFO HostContext] Well known directory 'Externals': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\externals'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] Starting process:
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\externals\node20\bin\node.exe'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Arguments: '"C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_actions\actions\checkout\v4\dist/index.js"'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\practica7-InfraCancer\practica7-InfraCancer'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Encoding web name: utf-8 ; code page: '65001'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-05-28 22:25:41Z INFO ProcessInvokerWrapper] Process started with process id 31356, waiting for process exit.
+[2026-05-28 22:25:41Z INFO AddMaskCommandExtension] Add new secret mask with length of 32
+[2026-05-28 22:25:41Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'f2b572bf-ac04-4d27-b829-8aa4370c592d', success rate: 1/1.
+[2026-05-28 22:25:41Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-05-28 22:25:41Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag\blocks\7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c_78ba8581-af02-4074-a017-d58811279727.1
+[2026-05-28 22:25:42Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:42Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-05-28 22:25:42Z INFO ProcessInvokerWrapper] Finished process 31356 with exit code 0, and elapsed time 00:00:00.8103393.
+[2026-05-28 22:25:42Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp\_runner_file_commands\step_summary_5fc20dcc-e2b3-46a1-b46e-97fe0704814e) is empty; skipping attachment upload
+[2026-05-28 22:25:42Z INFO StepsRunner] Step result: 
+[2026-05-28 22:25:42Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "actions/checkout",
+  "ref": "v4",
+  "type": "node20",
+  "stage": "Post",
+  "stepId": "f2b572bf-ac04-4d27-b829-8aa4370c592d",
+  "result": "succeeded",
+  "errorMessages": [
+    "The process 'C:\\Program Files\\Git\\cmd\\git.exe' failed with exit code 128"
+  ],
+  "executionTimeInSeconds": 1,
+  "startTime": "2026-05-28T22:25:41.2506795Z",
+  "finishTime": "2026-05-28T22:25:42.082553Z"
+}.
+[2026-05-28 22:25:42Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-05-28 22:25:42Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-05-28 22:25:42Z INFO JobRunner] Finalize job.
+[2026-05-28 22:25:42Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:42Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:42Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:42Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:42Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:42Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:42Z INFO JobExtension] Initialize Env context
+[2026-05-28 22:25:42Z INFO JobExtension] Initialize steps context
+[2026-05-28 22:25:42Z INFO JobExtension] Total accessible running process: 319.
+[2026-05-28 22:25:42Z INFO JobExtension] Inspecting process environment variables. PID: 33228 (docker)
+[2026-05-28 22:25:42Z INFO JobExtension] Inspecting process environment variables. PID: 34172 (conhost)
+[2026-05-28 22:25:42Z INFO JobExtension] Wait for all connectivity checks to finish.
+[2026-05-28 22:25:42Z INFO JobExtension] Connectivity check result: GitHub.Runner.Worker.JobExtension+CheckResult
+[2026-05-28 22:25:42Z INFO JobExtension] Connectivity check result: GitHub.Runner.Worker.JobExtension+CheckResult
+[2026-05-28 22:25:42Z INFO JobExtension] Connectivity check result: GitHub.Runner.Worker.JobExtension+CheckResult
+[2026-05-28 22:25:42Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "complete_job",
+  "type": "runner",
+  "stage": "Post",
+  "stepId": "cebbc748-c214-4ed3-90c1-6d9d34be2632",
+  "result": "succeeded",
+  "errorMessages": [
+    "Node.js 20 actions are deprecated. The following actions are running on Node.js 20 and may not work as expected: actions/checkout@v4. Actions will be forced to run with Node.js 24 by default starting June 2nd, 2026. Node.js 20 will be removed from the runn"
+  ],
+  "executionTimeInSeconds": 1,
+  "startTime": "2026-05-28T22:25:42.0858482Z",
+  "finishTime": "2026-05-28T22:25:42.1154927Z"
+}.
+[2026-05-28 22:25:42Z INFO JobRunner] Job result after all job steps finish: Failed
+[2026-05-28 22:25:42Z INFO JobRunner] Completing the job execution context.
+[2026-05-28 22:25:42Z INFO JobRunner] Shutting down the job server queue.
+[2026-05-28 22:25:42Z INFO JobServerQueue] Fire signal to shutdown all queues.
+[2026-05-28 22:25:42Z INFO JobServerQueue] Tried to upload 1 file(s) to results, success rate: 1/1.
+[2026-05-28 22:25:43Z INFO JobServerQueue] All queue process task stopped.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'f2b572bf-ac04-4d27-b829-8aa4370c592d', success rate: 1/1.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'cebbc748-c214-4ed3-90c1-6d9d34be2632', success rate: 1/1.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Web console line queue drained.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Uploading 4 files in one shot.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Try to upload 4 log files or attachments, success rate: 4/4.
+[2026-05-28 22:25:43Z INFO JobServerQueue] File upload queue drained.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Starting results-based upload queue...
+[2026-05-28 22:25:43Z INFO JobServerQueue] Uploading 3 file(s) in one shot through results service.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag\blocks\7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c_f2b572bf-ac04-4d27-b829-8aa4370c592d.1
+[2026-05-28 22:25:43Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-05-28 22:25:43Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag\blocks\7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c_cebbc748-c214-4ed3-90c1-6d9d34be2632.1
+[2026-05-28 22:25:44Z INFO JobServerQueue] Got a job log file to send to results service.
+[2026-05-28 22:25:44Z INFO JobServerQueue] Starting upload of job log file to results service ResultsLog, C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag\blocks\7c4c343a-f44d-4c0b-b88d-1dc0024ebb9c_b85fb8fe-6126-5937-ad7c-83fd9287dd1d.1
+[2026-05-28 22:25:44Z INFO JobServerQueue] Tried to upload 3 file(s) to results, success rate: 3/3.
+[2026-05-28 22:25:44Z INFO JobServerQueue] Results upload queue drained.
+[2026-05-28 22:25:44Z INFO JobServerQueue] Timeline update queue drained.
+[2026-05-28 22:25:44Z INFO JobServerQueue] Disposing job server ...
+[2026-05-28 22:25:44Z INFO JobServerQueue] Disposing results server ...
+[2026-05-28 22:25:44Z INFO JobServerQueue] All queue process tasks have been stopped, and all queues are drained.
+[2026-05-28 22:25:44Z INFO TempDirectoryManager] Cleaning runner temp folder: C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_work\_temp
+[2026-05-28 22:25:44Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\bin'
+[2026-05-28 22:25:44Z INFO HostContext] Well known directory 'Root': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner'
+[2026-05-28 22:25:44Z INFO HostContext] Well known directory 'Diag': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag'
+[2026-05-28 22:25:44Z INFO HostContext] Well known config file 'Telemetry': 'C:\Users\Nai\OneDrive\Documentos\Universidad\Practicas\infraestructuras\Practica7Horrenda\Practica6Alumnos\actions-runner\_diag\.telemetry'
+[2026-05-28 22:25:44Z INFO JobRunner] Raising job completed against run service
+[2026-05-28 22:25:45Z INFO Worker] Job completed.
